@@ -277,12 +277,12 @@ testoperaton:
   ingress:
     enabled: true
     annotations:
-      kubernetes.io/ingress.class: nginx
     # kubernetes.io/tls-acme: "true"
     hosts:
       - host: operaton.dmn.studio
         paths:
           - /
+    ingressClassName: ""
     tls: []
     #  - secretName: operaton-tls
     #    hosts:
